@@ -68,4 +68,13 @@ RSpec.describe ChangeCase do
     expect(ChangeCase.snake(str)).to eq("version_1_2_10")
     expect(ChangeCase.train(str)).to eq("Version-1-2-10")
   end
+
+  it "does not raise on nil input" do
+    expect(ChangeCase.swap(nil)).to eq("")
+    expect(ChangeCase.sponge(nil)).to eq("")
+    expect(ChangeCase.upper_first(nil)).to eq("")
+    expect(ChangeCase.lower_first(nil)).to eq("")
+    expect(ChangeCase.upper?(nil)).to eq(false)
+    expect(ChangeCase.lower?(nil)).to eq(false)
+  end
 end

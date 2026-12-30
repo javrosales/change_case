@@ -73,32 +73,34 @@ module ChangeCase
 
   # Converts the string with uppercase characters to lowercase and vice versa.
   def self.swap(input)
-    input.swapcase
+    input.to_s.swapcase
   end
 
   # Converts the string with random capitalization applied.
   def self.sponge(input)
-    input.chars.map { |char| rand(2).zero? ? char.downcase : char.upcase }.join
+    input.to_s.chars.map { |char| rand(2).zero? ? char.downcase : char.upcase }.join
   end
 
   # Converts the first character in the string to uppercase.
   def self.upper_first(input)
-    input.empty? ? "" : input[0].upcase.concat(input[1..])
+    str = input.to_s
+    str.empty? ? "" : str[0].upcase.concat(str[1..])
   end
 
   # Converts the first character in the string to lowercase.
   def self.lower_first(input)
-    input.empty? ? "" : input[0].downcase.concat(input[1..])
+    str = input.to_s
+    str.empty? ? "" : str[0].downcase.concat(str[1..])
   end
 
   # Returns +true+ if the string is uppercase only.
   def self.upper?(input)
-    input == input.upcase
+    !input.nil? && input == input.upcase
   end
 
   # Returns +true+ if the string is lowercase only.
   def self.lower?(input)
-    input == input.downcase
+    !input.nil? && input == input.downcase
   end
 
   private_class_method def self.split_string(input)
