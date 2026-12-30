@@ -1,3 +1,7 @@
+## [0.4.0] - 2026-12-30
+
+- Handle nil input safely
+
 ## [0.3.0] - 2025-01-16
 
 - Include case methods to String class

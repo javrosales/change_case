@@ -2,7 +2,7 @@
 
 Transform a string between `camelCase`, `PascalCase`, `Capital Case`, `snake_case`, `kebab-case`, `CONSTANT_CASE` and others.
 
-[![Build Status](https://github.com/javoeria/change_case/actions/workflows/main.yml/badge.svg)](https://github.com/javoeria/change_case/actions/workflows/main.yml)
+[![Build Status](https://github.com/javrosales/change_case/actions/workflows/main.yml/badge.svg)](https://github.com/javrosales/change_case/actions/workflows/main.yml)
 [![Gem Version](https://badge.fury.io/rb/change_case.svg)](https://rubygems.org/gems/change_case)
 
 ## Installation
@@ -37,7 +37,7 @@ Included case methods:
 | `capital`      | `capitalcase`  | `Two Words` |
 | `constant`     | `constantcase` | `TWO_WORDS` |
 | `dot`          | `dotcase`      | `two.words` |
-| `kebab`        | `kebabcae`     | `two-words` |
+| `kebab`        | `kebabcase`    | `two-words` |
 | `no`           | `nocase`       | `two words` |
 | `pascal`       | `pascalcase`   | `TwoWords`  |
 | `pascal_snake` | `pascalcase`   | `Two_Words` |
@@ -57,7 +57,7 @@ To install this gem onto your local machine, run `bundle exec rake install`. To 
 
 ## Contributing
 
-Bug reports and pull requests are welcome on GitHub at https://github.com/javoeria/change_case.
+Bug reports and pull requests are welcome on GitHub at https://github.com/javrosales/change_case.
 
 ## License
 
